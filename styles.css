@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+h1{color: aquamarine;font-family: "Roboto Mono", monospace;}
+body{color: aquamarine; background-color: black;font-family: "Roboto Mono", monospace; margin: 30px;}
+table, tr, th, td {
+    border: 1px solid #ffb6c1;
+    font-family: "Roboto Mono", monospace;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+th {
+    background-color: #ffb6c1;
+    color: black;
+}
+
+td {
+    background-color: #ffd6de;
+    color: black;
+}
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.caption {
+    font-size: 12px;
+}
+.section {
+    margin-bottom: 30px;
+    padding: 15px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+body {
+    word-wrap: break-word;
+}
+@media (max-width: 768px) {
+
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #e36161;
+    padding: 10px;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+a:hover {
+    color: white;
+}
+img {
+    border-radius: 12px;
+}
+.profile-pic {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+.about-section {
+    margin-bottom: 30px;
+}
+
+.about-section img {
+    border-radius: 15px;
+}
+.section {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+.photo {
+    text-align: center;
+}
